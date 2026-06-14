@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints
+models/best_model/
+models/saved/
+checkpoint-*/
+
+# Cache
+.cache/
+*.cache
+embedding_cache.pkl
+
+# Streamlit
+.streamlit/
+
+# Temp files
+temp.pdf
+temp.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
